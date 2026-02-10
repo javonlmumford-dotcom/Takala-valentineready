@@ -37,8 +37,23 @@ button{padding:15px 25px;font-size:1.1em;border-radius:30px;border:none;cursor:p
 <div id="response">🥰 I knew it! I love you endlessly, my beautiful wife 💍💖</div>
 </div>
 <script>
-function sayYes(){document.getElementById('response').style.display='block'}
-function moveNo(){const b=document.getElementById('noBtn');b.style.left=Math.random()*250+'px';b.style.top=Math.random()*50+'px'}
+const music = document.getElementById("bgMusic");
+
+document.body.addEventListener("click", () => {
+    music.play().catch(() => {});
+}, { once: true });
+
+function sayYes() {
+    music.play().catch(() => {});
+    document.getElementById("response").style.display = "block";
+}
+
+function moveNo() {
+    const btn = document.getElementById("noBtn");
+    btn.style.left = Math.random() * 250 + "px";
+    btn.style.top = Math.random() * 50 + "px";
+}
 </script>
+
 </body>
 </html>
