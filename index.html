@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Takala, Be My Valentine 💖</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#ff4e8a,#ff9a9e);min-height:100vh;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center}
+.card{background:rgba(255,255,255,.15);padding:30px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:500px;width:90%}
+.photos{display:flex;gap:10px;justify-content:center;margin:20px 0;flex-wrap:wrap}
+.photos img{width:120px;height:120px;object-fit:cover;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.4)}
+.buttons{margin-top:20px;position:relative;height:80px}
+button{padding:15px 25px;font-size:1.1em;border-radius:30px;border:none;cursor:pointer}
+#yesBtn{background:#fff;color:#ff4e8a}
+#noBtn{background:#ff2e63;color:#fff;position:absolute}
+#response{display:none;margin-top:20px;font-size:1.4em}
+</style>
+</head>
+<body>
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+<div class="card">
+<h1>💖 Takala 💖</h1>
+<p>From the moment you became my wife, my life became fuller, brighter, and filled with more love than I ever thought possible.</p>
+<p>Even though I already get the honor of calling you my wife, I still choose you every single day…</p>
+<div class="photos">
+  <img src="photo1.jpg" alt="Us">
+  <img src="photo2.jpg" alt="Us">
+  <img src="photo3.jpg" alt="Us">
+</div>
+<p>So my love, today and always… will you continue being my Valentine? 💘</p>
+<div class="buttons">
+  <button id="yesBtn" onclick="sayYes()">Yes 💕</button>
+  <button id="noBtn" onmouseover="moveNo()">No 😅</button>
+</div>
+<div id="response">🥰 I knew it! I love you endlessly, my beautiful wife 💍💖</div>
+</div>
+<script>
+function sayYes(){document.getElementById('response').style.display='block'}
+function moveNo(){const b=document.getElementById('noBtn');b.style.left=Math.random()*250+'px';b.style.top=Math.random()*50+'px'}
+</script>
+</body>
+</html>
